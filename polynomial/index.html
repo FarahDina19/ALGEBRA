@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polynomial Video Notes and Operations</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding-bottom: env(safe-area-inset-bottom);
+            background: #f8fafc;
+            color: #111827;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .merge-nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: calc(12px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 12px max(16px, env(safe-area-inset-left));
+            background: rgba(255, 255, 255, 0.94);
+            border-bottom: 1px solid #e5e7eb;
+            box-shadow: 0 2px 12px rgba(15, 23, 42, 0.08);
+            backdrop-filter: blur(10px);
+        }
+
+        .merge-title {
+            min-width: 0;
+            font-size: 1rem;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .merge-links {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .merge-links a,
+        .merge-links button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 36px;
+            padding: 8px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            color: #1f2937;
+            background: #ffffff;
+            font-size: 0.9rem;
+            font-weight: 700;
+            line-height: 1;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .merge-links a:hover,
+        .merge-links button:hover,
+        .merge-links button:focus-visible,
+        .merge-links a:focus-visible {
+            border-color: #2563eb;
+            color: #1d4ed8;
+            outline: none;
+        }
+
+        .merged-section {
+            min-height: calc(100vh - 61px);
+            border-bottom: 1px solid #d1d5db;
+            background: #ffffff;
+        }
+
+        .section-label {
+            margin: 0;
+            padding: 12px 20px;
+            border-bottom: 1px solid #e5e7eb;
+            background: #f1f5f9;
+            color: #0f172a;
+            font-size: 0.95rem;
+            font-weight: 800;
+            letter-spacing: 0;
+        }
+
+        iframe {
+            display: block;
+            width: 100%;
+            min-height: calc(100vh - 110px);
+            border: 0;
+            background: #ffffff;
+        }
+
+        #polynomial-notes iframe {
+            height: 820px;
+            min-height: calc(100vh - 110px);
+        }
+
+        #polynomial-operations iframe {
+            min-height: 1200px;
+        }
+
+        @media (max-width: 700px) {
+            .merge-nav {
+                align-items: center;
+                flex-direction: row;
+                gap: 12px;
+            }
+
+            .merge-title {
+                font-size: 0.9rem;
+                white-space: normal;
+            }
+
+            .merge-links {
+                flex: 0 0 auto;
+            }
+
+            .merge-links button {
+                min-width: 112px;
+                min-height: 48px;
+                padding: 12px 14px;
+                border-color: #4f46e5;
+                color: #ffffff;
+                background: #4f46e5;
+                font-size: 1rem;
+            }
+
+            .section-label {
+                padding: 10px 14px;
+            }
+
+            iframe {
+                min-height: calc(100dvh - 124px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="merge-nav" aria-label="Merged polynomial document navigation">
+        <div class="merge-title">Polynomial Video Notes and Practice Operations</div>
+        <div class="merge-links">
+            <button type="button" onclick="openPractice()">🎮 Practice</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="merged-section" id="polynomial-notes" aria-labelledby="polynomial-notes-heading">
+            <h1 class="section-label" id="polynomial-notes-heading">Simple Polynomial Video Notes</h1>
+            <iframe
+                id="notes-frame"
+                src="polynomial_notes.html?v=frame-fix"
+                title="Polynomial Video Notes"
+                loading="eager">
+            </iframe>
+        </section>
+
+        <section class="merged-section" id="polynomial-operations" aria-labelledby="polynomial-operations-heading">
+            <h1 class="section-label" id="polynomial-operations-heading">Polynomial Operations Practice</h1>
+            <iframe
+                id="operations-frame"
+                src="polynomial_operations_updated.html?v=equation-keyboard-3"
+                title="Polynomial Operations"
+                loading="eager">
+            </iframe>
+        </section>
+
+    </main>
+
+    <script>
+        const operationsFrame = document.getElementById('operations-frame');
+
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function openPractice() {
+            const openPracticeTab = () => {
+                try {
+                    operationsFrame.contentWindow.showTab('practice');
+                    resizeOperationsFrame();
+                } catch (error) {
+                    console.error('Unable to open Practice tab:', error);
+                }
+                scrollToSection('polynomial-operations');
+            };
+
+            if (operationsFrame.contentDocument &&
+                operationsFrame.contentDocument.readyState === 'complete') {
+                openPracticeTab();
+            } else {
+                operationsFrame.addEventListener('load', openPracticeTab, { once: true });
+                operationsFrame.src = operationsFrame.src;
+            }
+        }
+
+        function resizeOperationsFrame() {
+            try {
+                const doc = operationsFrame.contentDocument || operationsFrame.contentWindow.document;
+                const body = doc.body;
+                const html = doc.documentElement;
+                const height = Math.max(
+                    body.scrollHeight,
+                    body.offsetHeight,
+                    html.clientHeight,
+                    html.scrollHeight,
+                    html.offsetHeight
+                );
+
+                operationsFrame.style.height = `${height}px`;
+            } catch (error) {
+                operationsFrame.style.height = '1200px';
+            }
+        }
+
+        operationsFrame.addEventListener('load', () => {
+            resizeOperationsFrame();
+            try {
+                operationsFrame.contentWindow.addEventListener('app-height-change', resizeOperationsFrame);
+            } catch (error) {
+                console.error('Unable to attach frame resize listener:', error);
+            }
+        });
+        window.addEventListener('resize', resizeOperationsFrame);
+    </script>
+</body>
+</html>
