@@ -131,8 +131,8 @@
               <div class="card"><strong>4. Visual Sort & Matching</strong><p>Drag and drop like terms; match vocabulary to meaning.</p></div>
               <div class="card"><strong>5. Order of Operations (BODMAS)</strong><p>Brackets, orders, division and multiplication, then addition and subtraction.</p></div>
               <div class="card"><strong>6. Removing Brackets</strong><p>Expand a single bracket, including a minus in front.</p></div>
-              <div class="card"><strong>7. Expansion</strong><p>Single and double brackets, then combine like terms.</p></div>
-              <div class="card"><strong>8. Factorisation</strong><p>Common factor, difference of squares, trinomials and grouping.</p></div>
+              <div class="card"><strong>7. Expansion</strong><p>Single and double brackets with colour showing each product.</p></div>
+              <div class="card"><strong>8. Factorisation</strong><p>Common factor and grouping, with colour showing each change.</p></div>
               <div class="card"><strong>9. Word Problems</strong><p>Turn a short story into an algebraic expression.</p></div>
               <div class="card"><strong>10. Abstract Equation</strong><p>Type answers using a mobile-friendly math keypad, with Brackets, BODMAS and Factorise modes.</p></div>
             </div>
@@ -406,23 +406,6 @@
         </div></div>
       </section>
 
-      <section class="slide" data-title="Expansion: Quadratic Results">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-abstract">📘 Expansion III</span>
-            <h2>Combine Like Terms</h2>
-            <p>After expanding, the two middle terms are like terms. Add them to get the final answer.</p>
-            <div class="note"><strong>Key rule:</strong><br>The answer has one squared term, one middle term and one constant.</div>
-            
-            
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
-            <div class="demo-card" data-demo="expand3"><h3>Animated expansion</h3><div class="demo-stage" id="expand3Stage"></div><div class="demo-controls" data-controls="expand3"></div></div>
-          </div>
-        </div></div>
-      </section>
-
       <section class="slide" data-title="BODMAS: Order of Operations">
         <div class="slide-shell"><div class="slide-grid">
           <div class="pane left">
@@ -470,40 +453,6 @@
           <div class="pane right">
             <span class="pane-kicker k-abstract">▶ Play/Pause</span>
             <div class="demo-card" data-demo="fact1"><h3>Animated factorisation</h3><div class="demo-stage" id="fact1Stage"></div><div class="demo-controls" data-controls="fact1"></div></div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide" data-title="Factorization II: Difference of Two Squares">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-abstract">📘 Factorization II</span>
-            <h2>Difference of Two Squares</h2>
-            <p>Two square terms separated by a minus sign.</p>
-            <div class="note"><strong>Key rule:</strong><br><span class="eq">a² − b² = (a + b)(a − b)</span></div>
-            <div class="warning">A sum of two squares, such as x² + 16, cannot be factorised this way.</div>
-            
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
-            <div class="demo-card" data-demo="fact2"><h3>Animated factorisation</h3><div class="demo-stage" id="fact2Stage"></div><div class="demo-controls" data-controls="fact2"></div></div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide" data-title="Factorization III: Quadratic Trinomials">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-abstract">📘 Factorization III</span>
-            <h2>Quadratic Trinomials</h2>
-            <p>For <span class="eq">x² + bx + c</span>, find two numbers that multiply to c and add to b.</p>
-            <div class="note"><strong>Key rule:</strong><br><span class="eq">x² + bx + c = (x + p)(x + q)</span> where <span class="eq">pq = c</span> and <span class="eq">p + q = b</span></div>
-            <div class="warning">For <span class="eq">ax² + bx + c</span>, multiply a × c and split the middle term.</div>
-            
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
-            <div class="demo-card" data-demo="fact3"><h3>Animated factorisation</h3><div class="demo-stage" id="fact3Stage"></div><div class="demo-controls" data-controls="fact3"></div></div>
           </div>
         </div></div>
       </section>
@@ -678,9 +627,6 @@
       {skill:'Expand • Negative outside',q:'-4(2y - 3)',a:'-8y+12',hint:'-4 × 2y = -8y, and -4 × (-3) = +12.',steps:'-4(2y - 3) = -8y + 12'},
       {skill:'Expand • Minus in front',q:'-(a - 6)',a:'-a+6',hint:'A minus in front flips every sign inside.',steps:'-(a - 6) = -a + 6'},
       {skill:'Expand • Then simplify',q:'2(m + 4) - (m - 1)',a:'m+9',hint:'Expand both brackets first, then collect m terms and numbers.',steps:'2m + 8 - m + 1 = m + 9'},
-      {skill:'Expand • Two brackets',q:'(x + 2)(x + 5)',a:'x^2+7x+10',hint:'Four products: x², 5x, 2x and 10.',steps:'x² + 5x + 2x + 10 = x² + 7x + 10'},
-      {skill:'Expand • Two brackets',q:'(p - 3)(p + 4)',a:'p^2+p-12',hint:'4p - 3p = p.',steps:'p² + 4p - 3p - 12 = p² + p - 12'},
-      {skill:'Expand • Leading coefficient',q:'(2h + 1)(h - 3)',a:'2h^2-5h-3',hint:'The middle terms are -6h and +h.',steps:'2h² - 6h + h - 3 = 2h² - 5h - 3'},
       {skill:'Expand • Nested brackets',q:'2[3 + 2(x - 1)]',a:'4x+2',hint:'Work from the inside bracket outwards.',steps:'2[3 + 2x - 2] = 2[2x + 1] = 4x + 2'}
     ];
     problems.bodmas=[
@@ -695,30 +641,21 @@
     ];
     problems.factor=[
       {skill:'Factorise • Common factor',q:'2x - 8',a:'2(x-4)',alts:[],hint:'What number divides both 2x and 8?',steps:'2x - 8 = 2(x - 4)'},
-      {skill:'Factorise • Common factor',q:'6x^2 + 9x',a:'3x(2x+3)',alts:['3x(2x+3)'],hint:'The largest shared factor is 3x.',steps:'6x² + 9x = 3x(2x + 3)'},
+      {skill:'Factorise • Common factor',q:'6x + 9',a:'3(2x+3)',alts:[],hint:'What number divides both 6x and 9?',steps:'6x + 9 = 3(2x + 3)'},
       {skill:'Factorise • Common factor',q:'12xy - 8y',a:'4y(3x-2)',alts:[],hint:'Take out 4y.',steps:'12xy - 8y = 4y(3x - 2)'},
-      {skill:'Factorise • Difference of squares',q:'x^2 - 16',a:'(x+4)(x-4)',alts:['(x-4)(x+4)'],hint:'x² - 4² = (x + 4)(x - 4).',steps:'x² - 16 = (x + 4)(x - 4)'},
-      {skill:'Factorise • Difference of squares',q:'25 - m^2',a:'(5+m)(5-m)',alts:['(5-m)(5+m)'],hint:'25 = 5² and m² = m × m.',steps:'25 - m² = (5 + m)(5 - m)'},
-      {skill:'Factorise • Difference of squares',q:'9x^2 - 16',a:'(3x+4)(3x-4)',alts:['(3x-4)(3x+4)'],hint:'9x² = (3x)² and 16 = 4².',steps:'9x² - 16 = (3x + 4)(3x - 4)'},
-      {skill:'Factorise • Trinomial',q:'x^2 + 5x + 6',a:'(x+2)(x+3)',alts:['(x+3)(x+2)'],hint:'Two numbers that multiply to 6 and add to 5.',steps:'x² + 5x + 6 = (x + 2)(x + 3)'},
-      {skill:'Factorise • Trinomial',q:'x^2 + 4x - 12',a:'(x+6)(x-2)',alts:['(x-2)(x+6)'],hint:'Multiply to -12, add to 4.',steps:'x² + 4x - 12 = (x + 6)(x - 2)'},
-      {skill:'Factorise • Trinomial, a ≠ 1',q:'2x^2 + 3x - 20',a:'(2x-5)(x+4)',alts:['(x+4)(2x-5)'],hint:'2 × (-20) = -40. Find a pair that gives +3x.',steps:'2x² + 8x - 5x - 20 = (2x - 5)(x + 4)'},
       {skill:'Factorise • Grouping',q:'ax + bx + ay + by',a:'(a+b)(x+y)',alts:['(x+y)(a+b)'],hint:'Group the first two terms and the last two terms.',steps:'x(a + b) + y(a + b) = (a + b)(x + y)'},
       {skill:'Factorise • Grouping',q:'3h + hk - 6 - 2k',a:'(3+k)(h-2)',alts:['(h-2)(3+k)'],hint:'Group h(3 + k) and -2(3 + k).',steps:'h(3 + k) - 2(3 + k) = (3 + k)(h - 2)'}
     ];
     problems.mixed=[...problems.addsub,...problems.multiply,...problems.divide];
 
     const demoDefs={
-      expand1:{idx:0,playing:true,ms:2400,stage:'#expand1Stage',steps:[{cap:'The rule',html:'<div class="formula">a(b + c) = ab + ac</div>'},{cap:'Example: 3(k + 5)',html:'<div class="formula">3(k + 5)</div>'},{cap:'Multiply each term inside',html:'<div class="formula"><span class="term o">3k</span> <span class="term c">+ 15</span></div>'},{cap:'Final answer',html:'<div class="formula">3k + 15</div>'},{cap:'A negative outside: −3(k + 5)',html:'<div class="formula">−3k − 15</div><div class="tiny">Both terms become negative</div>'}]},
-      expand2:{idx:0,playing:true,ms:2400,stage:'#expand2Stage',steps:[{cap:'The rule: every term meets every term',html:'<div class="formula">(a + b)(c + d) = ac + ad + bc + bd</div>'},{cap:'Example: (p + q)(p − 5)',html:'<div class="formula">(p + q)(p − 5)</div>'},{cap:'Four products',html:'<div class="formula">p·p + p·(−5) + q·p + q·(−5)</div>'},{cap:'Final answer',html:'<div class="formula">p² − 5p + pq − 5q</div>'},{cap:'Another: (h − 4)(k − 2)',html:'<div class="formula">hk − 2h − 4k + 8</div><div class="tiny">Check the sign of every product</div>'}]},
-      expand3:{idx:0,playing:true,ms:2400,stage:'#expand3Stage',steps:[{cap:'Expand (2x + 3)(x − 4)',html:'<div class="formula">(2x + 3)(x − 4)</div>'},{cap:'Four products',html:'<div class="formula">2x² − 8x + 3x − 12</div>'},{cap:'Combine like terms: −8x + 3x = −5x',html:'<div class="formula">2x² − 5x − 12</div>'},{cap:'Expand (3h − 6)(2h − 5)',html:'<div class="formula">6h² − 15h − 12h + 30</div>'},{cap:'Combine: −15h − 12h = −27h',html:'<div class="formula">6h² − 27h + 30</div>'}]},
+      expand1:{idx:0,playing:true,ms:2400,stage:'#expand1Stage',steps:[{cap:'The rule: a(b + c) = ab + ac',html:'<div class="formula">a(b + c) = ab + ac</div>'},{cap:'Example: 3(k + 5)',html:'<div class="formula">3(k + 5)</div>'},{cap:'Colour the multiplier and each term',html:'<div class="formula"><span class="term o">3</span>(<span class="term x">k</span> + <span class="term c">5</span>)</div>'},{cap:'Multiply each term',html:'<div class="formula"><span class="term x">3k</span> + <span class="term c">15</span></div>'},{cap:'Negative outside: −3(k + 5)',html:'<div class="formula"><span class="term bad">−3</span>(<span class="term x">k</span> + <span class="term c">5</span>)</div><div class="tiny">Both products become negative</div>'},{cap:'Final answer',html:'<div class="formula"><span class="term x">−3k</span> <span class="term c">− 15</span></div>'}]},
+      expand2:{idx:0,playing:true,ms:2400,stage:'#expand2Stage',steps:[{cap:'The rule: every term meets every term',html:'<div class="formula">(a + b)(c + d) = ac + ad + bc + bd</div>'},{cap:'Example: (x + 2)(y + 3)',html:'<div class="formula">(x + 2)(y + 3)</div>'},{cap:'Four colour-coded products',html:'<div class="formula"><span class="term x">xy</span> + <span class="term y">3x</span> + <span class="term c">2y</span> + <span class="term o">6</span></div>'},{cap:'Final answer',html:'<div class="formula">xy + 3x + 2y + 6</div>'},{cap:'Watch the signs: (m + 4)(n − 1)',html:'<div class="formula"><span class="term x">mn</span> <span class="term bad">− m</span> <span class="term y">+ 4n</span> <span class="term c">− 4</span></div><div class="tiny">Each colour is one product</div>'}]},
       bodmas1:{idx:0,playing:true,ms:2400,stage:'#bodmas1Stage',steps:[{cap:'Find the first operation: brackets',html:'<div class="formula">(8 − 2) ÷ 3 + 4</div>'},{cap:'Brackets: 8 − 2 = 6',html:'<div class="formula">6 ÷ 3 + 4</div>'},{cap:'Divide next: 6 ÷ 3 = 2',html:'<div class="formula">2 + 4</div>'},{cap:'Add last',html:'<div class="formula">6</div>'}]},
-      bodmas2:{idx:0,playing:true,ms:2400,stage:'#bodmas2Stage',steps:[{cap:'Multiply before you add',html:'<div class="formula">5 + <span class="term o">4 × 3</span></div>'},{cap:'Result of 4 × 3',html:'<div class="formula">5 + 12</div>'},{cap:'Add last',html:'<div class="formula">17</div>'},{cap:'Powers come before × and ÷',html:'<div class="formula">2 + <span class="term o">3²</span> × 2</div><div class="tiny">3² = 9, not 6</div>'},{cap:'Then × and +',html:'<div class="formula">2 + 9 × 2 = 2 + 18 = 20</div>'}]},
-      brackets:{idx:0,playing:true,ms:2400,stage:'#bracketsStage',steps:[{cap:'Multiply every term: 3(x + 4)',html:'<div class="formula">3x + 12</div>'},{cap:'Minus outside: −(2y − 5)',html:'<div class="formula">−2y + 5</div><div class="tiny">Every sign inside flips</div>'},{cap:'Two groups: 2(a − 3) − (a + 1)',html:'<div class="formula">2a − 6 − a − 1</div>'},{cap:'Collect like terms',html:'<div class="formula">a − 7</div>'},{cap:'Nested: 2[3 + 2(x − 1)]',html:'<div class="formula">2[3 + 2x − 2] = 2[2x + 1] = 4x + 2</div><div class="tiny">Inside bracket first</div>'}]},
-      fact1:{idx:0,playing:true,ms:2400,stage:'#fact1Stage',steps:[{cap:'Find the common factor of 2x and 8',html:'<div class="formula">2x − 8</div>'},{cap:'Take out 2',html:'<div class="formula">2(x − 4)</div>'},{cap:'Common factor 3x',html:'<div class="formula">6x² + 9x = 3x(2x + 3)</div>'},{cap:'Common factor 4y',html:'<div class="formula">12xy − 8y = 4y(3x − 2)</div>'},{cap:'Check by expanding',html:'<div class="formula">4y(3x − 2) = 12xy − 8y ✅</div>'}]},
-      fact2:{idx:0,playing:true,ms:2400,stage:'#fact2Stage',steps:[{cap:'x² − 16: write as a² − b²',html:'<div class="formula">x² − 4²</div>'},{cap:'Use a² − b² = (a + b)(a − b)',html:'<div class="formula">(x + 4)(x − 4)</div>'},{cap:'25 − m²',html:'<div class="formula">(5 + m)(5 − m)</div>'},{cap:'9x² − 16 = (3x)² − 4²',html:'<div class="formula">(3x + 4)(3x − 4)</div>'},{cap:'Caution: x² + 16 does not factorise this way',html:'<div class="danger"><span class="formula">x² + 16 ❌</span></div>'}]},
-      fact3:{idx:0,playing:true,ms:2400,stage:'#fact3Stage',steps:[{cap:'x² + 5x + 6: find two numbers',html:'<div class="formula">product 6, sum 5</div>'},{cap:'2 and 3: 2 × 3 = 6, 2 + 3 = 5',html:'<div class="formula">(x + 2)(x + 3)</div>'},{cap:'x² + 4x − 12: 6 × (−2) = −12, 6 − 2 = 4',html:'<div class="formula">(x + 6)(x − 2)</div>'},{cap:'2x² + 3x − 20: 2 × (−20) = −40',html:'<div class="formula">2x² + 8x − 5x − 20</div>'},{cap:'Group and factor',html:'<div class="formula">2x(x + 4) − 5(x + 4) = (2x − 5)(x + 4)</div>'}]},
-      fact4:{idx:0,playing:true,ms:2400,stage:'#fact4Stage',steps:[{cap:'ax + bx + ay + by: group the pairs',html:'<div class="formula">(ax + bx) + (ay + by)</div>'},{cap:'Factor each group',html:'<div class="formula">x(a + b) + y(a + b)</div>'},{cap:'Common bracket (a + b) comes out',html:'<div class="formula">(a + b)(x + y)</div>'},{cap:'3h + hk − 6 − 2k: group',html:'<div class="formula">h(3 + k) − 2(3 + k)</div>'},{cap:'Final answer',html:'<div class="formula">(3 + k)(h − 2)</div>'}]},
+      bodmas2:{idx:0,playing:true,ms:2400,stage:'#bodmas2Stage',steps:[{cap:'Multiply before you add',html:'<div class="formula">5 + <span class="term o">4 × 3</span></div>'},{cap:'Result of 4 × 3',html:'<div class="formula">5 + <span class="term x">12</span></div>'},{cap:'Add last',html:'<div class="formula">17</div>'},{cap:'Powers come before × and ÷',html:'<div class="formula">2 + <span class="term o">3²</span> × 2</div><div class="tiny">3² = 9, not 6</div>'},{cap:'Then × and +',html:'<div class="formula">2 + <span class="term o">9 × 2</span> = 2 + 18 = 20</div>'}]},
+      brackets:{idx:0,playing:true,ms:2400,stage:'#bracketsStage',steps:[{cap:'Multiply every term: 3(x + 4)',html:'<div class="formula"><span class="term o">3</span>(<span class="term x">x</span> + <span class="term c">4</span>)</div>'},{cap:'Result',html:'<div class="formula"><span class="term x">3x</span> + <span class="term c">12</span></div>'},{cap:'Minus outside: −(2y − 5)',html:'<div class="formula"><span class="term bad">−</span>(<span class="term y">2y</span> <span class="term c">− 5</span>)</div>'},{cap:'Every sign inside flips',html:'<div class="formula"><span class="term y">−2y</span> <span class="term c">+ 5</span></div><div class="tiny">Red sign changed, so every sign inside changed</div>'},{cap:'Two groups: 2(a − 3) − (a + 1)',html:'<div class="formula">2a − 6 − a − 1</div>'},{cap:'Collect like terms',html:'<div class="formula">a − 7</div>'},{cap:'Nested: 2[3 + 2(x − 1)]',html:'<div class="formula">2[3 + 2x − 2] = 2[2x + 1] = 4x + 2</div><div class="tiny">Inside bracket first</div>'}]},
+      fact1:{idx:0,playing:true,ms:2400,stage:'#fact1Stage',steps:[{cap:'Find the common factor in 2x − 8',html:'<div class="formula"><span class="term x">2x</span> <span class="term c">− 8</span></div><div class="tiny">Both terms share the factor 2</div>'},{cap:'Take out 2',html:'<div class="formula"><span class="term o">2</span>(<span class="term x">x</span> <span class="term c">− 4</span>)</div>'},{cap:'12xy − 8y: common factor 4y',html:'<div class="formula"><span class="term o">4y</span>(3x − 2)</div>'},{cap:'Simple case: 6x + 9',html:'<div class="formula"><span class="term o">3</span>(2x + 3)</div>'},{cap:'Check by expanding',html:'<div class="formula">4y(3x − 2) = 12xy − 8y ✅</div>'}]},
+      fact4:{idx:0,playing:true,ms:2400,stage:'#fact4Stage',steps:[{cap:'ax + bx + ay + by: group the pairs',html:'<div class="formula"><span class="term x">ax + bx</span> + <span class="term y">ay + by</span></div>'},{cap:'Take out the common letter in each group',html:'<div class="formula"><span class="term x">x</span>(a + b) + <span class="term y">y</span>(a + b)</div>'},{cap:'The bracket (a + b) is common to both',html:'<div class="formula"><span class="term o">(a + b)</span>(x + y)</div>'},{cap:'3h + hk − 6 − 2k: group',html:'<div class="formula"><span class="term x">3h + hk</span> <span class="term y">− 6 − 2k</span></div>'},{cap:'Factor each group',html:'<div class="formula"><span class="term x">h</span>(3 + k) <span class="term y">− 2</span>(3 + k)</div>'},{cap:'Final answer',html:'<div class="formula"><span class="term o">(3 + k)</span>(h − 2)</div>'}]},
       word1:{idx:0,playing:true,ms:2400,stage:'#word1Stage',steps:[{cap:'A box has y sweets. Mei has 4 boxes.',html:'<div class="formula">4 boxes × y = 4y</div>'},{cap:'She eats 7 sweets.',html:'<div class="formula">4y − 7</div>'},{cap:'Check: if y = 5, she has 20 − 7 = 13 sweets left',html:'<div class="success"><span class="formula">4y − 7 ✅</span></div>'}]},
       word2:{idx:0,playing:true,ms:2400,stage:'#word2Stage',steps:[{cap:'One ticket costs RM (x + 3).',html:'<div class="formula">Ali buys 4 tickets</div>'},{cap:'Total cost = 4 × (x + 3)',html:'<div class="formula">4(x + 3)</div>'},{cap:'Expand the bracket',html:'<div class="formula">4x + 12</div>'}]},
       parts:{idx:0,playing:true,ms:2300,stage:'#partsStage',steps:[
