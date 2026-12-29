@@ -85,9 +85,6 @@
     .mobile-help{display:none}.mini-nav{display:flex;gap:6px;justify-content:center;margin-top:8px}.mini-dot{width:9px;height:9px;border-radius:50%;background:#cbd5e1}.mini-dot.active{background:var(--primary)}
     @media(max-width:920px){.topbar{grid-template-columns:1fr;gap:8px;padding:10px}.brand{justify-content:center}.brand-title{font-size:.95rem}.brand-sub{display:none}.toolbar{justify-content:center}.slide-title{text-align:center}.stage{padding:8px}.slide-shell{border-radius:20px;padding:8px}.slide-grid{grid-template-columns:42% 58%;gap:8px}.pane{padding:12px;border-radius:18px}.grid2,.grid3{grid-template-columns:1fr}.drop-grid{grid-template-columns:1fr}.match-layout{grid-template-columns:1fr}.keypad{grid-template-columns:repeat(4,1fr)}.answer-row{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:1.75rem}h2{font-size:1.25rem}.lead{font-size:.94rem}.formula{font-size:1.35rem}.object-row{font-size:1.35rem}.mobile-help{display:block}.button-row .btn{min-height:44px;padding:9px 11px}.toolbtn{min-height:38px;padding:8px 10px}.counter{padding:8px 10px}}
     @media(max-width:560px){.brand-icon{display:none}.topbar{font-size:.88rem}.toolbar{gap:5px}.toolbtn span.txt{display:none}.counter{font-size:.82rem}.stage{padding:6px}.slide-grid{grid-template-columns:46% 54%}.pane{padding:10px}.card,.note,.success,.danger,.warning{padding:9px}.term{min-height:44px;min-width:48px;padding:8px 10px;margin:3px}.dropzone{min-height:105px;padding:7px}.demo-card{padding:10px;min-height:190px}.demo-stage{min-height:128px;padding:8px}.btn{width:100%;min-height:44px}.button-row{display:grid;grid-template-columns:1fr}.keypad button{min-height:39px}.badge,.pill{font-size:.75rem}.pane-kicker{font-size:.72rem}.tiny{font-size:.75rem}p{line-height:1.35}.stats{grid-template-columns:1fr 1fr}.stat{padding:6px}.stat b{font-size:1.05rem}}
-    .unify-size .pane .card p,.unify-size .pane .card strong,.unify-size .pane .note,.unify-size .pane .warning,.unify-size .pane .tiny,.unify-size .pane .card{font-size:1.1rem;line-height:1.5}
-    @keyframes stepIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-    .step-reveal{animation:stepIn .6s ease both;animation-delay:var(--d,0s)}
     @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   </style>
 </head>
@@ -132,12 +129,12 @@
               <div class="card"><strong>1. Algebra Language</strong><p>Term, expression, variable, constant, coefficient, operator.</p></div>
               <div class="card"><strong>2. Interactive Notes</strong><p>Clean diagram for expression, term, coefficient, variable, constant and operator.</p></div><div class="card"><strong>3. Concrete Situation</strong><p>Animated fruit/coin grouping before symbols.</p></div>
               <div class="card"><strong>4. Visual Sort & Matching</strong><p>Drag and drop like terms; match vocabulary to meaning.</p></div>
-              <div class="card"><strong>5. Abstract Equation</strong><p>Type answers using a mobile-friendly math keypad.</p></div>
-              <div class="card"><strong>6. BODMAS</strong><p>Order of operations with concrete, visual and abstract examples.</p></div>
-              <div class="card"><strong>7. Removing Brackets</strong><p>Expand brackets, including negative signs and nested brackets.</p></div>
-              <div class="card"><strong>8. Expansion & Factorization</strong><p>Single and double brackets, difference of squares, trinomials and grouping (PowerPoint 1.2).</p></div>
-              <div class="card"><strong>9. Workbook Practice</strong><p>Word problems and answers from the Unit 3 workbook.</p></div>
-              <div class="card"><strong>10. Nota Guru</strong><p>Talk track for each topic, referenced to DUM10052 Unit 1 Part 1A workbook pages.</p></div>
+              <div class="card"><strong>5. Order of Operations (BODMAS)</strong><p>Brackets, orders, division and multiplication, then addition and subtraction.</p></div>
+              <div class="card"><strong>6. Removing Brackets</strong><p>Expand a single bracket, including a minus in front.</p></div>
+              <div class="card"><strong>7. Expansion</strong><p>Single and double brackets, then combine like terms.</p></div>
+              <div class="card"><strong>8. Factorisation</strong><p>Common factor, difference of squares, trinomials and grouping.</p></div>
+              <div class="card"><strong>9. Word Problems</strong><p>Turn a short story into an algebraic expression.</p></div>
+              <div class="card"><strong>10. Abstract Equation</strong><p>Type answers using a mobile-friendly math keypad, with Brackets, BODMAS and Factorise modes.</p></div>
             </div>
           </div>
         </div></div>
@@ -375,6 +372,176 @@
         </div></div>
       </section>
 
+      <section class="slide" data-title="Expansion: Single Bracket">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-abstract">📘 Expansion I</span>
+            <h2>Expand a Single Bracket</h2>
+            <p>Multiply the number outside by every term inside the bracket.</p>
+            <div class="note"><strong>Key rule:</strong><br><span class="eq">a(b + c) = ab + ac</span></div>
+            <div class="warning">A negative outside flips every sign inside.</div>
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="demo-card" data-demo="expand1"><h3>Animated expansion</h3><div class="demo-stage" id="expand1Stage"></div><div class="demo-controls" data-controls="expand1"></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="Expansion: Double Brackets">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-abstract">📘 Expansion II</span>
+            <h2>Expand Two Brackets</h2>
+            <p>Every term in the first bracket multiplies every term in the second bracket. Then simplify.</p>
+            <div class="note"><strong>Key rule:</strong><br><span class="eq">(a + b)(c + d) = ac + ad + bc + bd</span></div>
+            <div class="warning">Four products, not two. Do not stop after the first and last terms.</div>
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="demo-card" data-demo="expand2"><h3>Animated expansion</h3><div class="demo-stage" id="expand2Stage"></div><div class="demo-controls" data-controls="expand2"></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="Expansion: Quadratic Results">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-abstract">📘 Expansion III</span>
+            <h2>Combine Like Terms</h2>
+            <p>After expanding, the two middle terms are like terms. Add them to get the final answer.</p>
+            <div class="note"><strong>Key rule:</strong><br>The answer has one squared term, one middle term and one constant.</div>
+            
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="demo-card" data-demo="expand3"><h3>Animated expansion</h3><div class="demo-stage" id="expand3Stage"></div><div class="demo-controls" data-controls="expand3"></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="BODMAS: Order of Operations">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-concrete">🧩 Concrete → Visual → Abstract</span>
+            <h2>BODMAS</h2>
+            <p>Work out the expression in the right order, not simply from left to right.</p>
+            <div class="note"><strong>Key rule:</strong><br><span class="eq">B → O → DM → AS</span><br>Brackets, Orders, Divide and Multiply (left to right), Add and Subtract (left to right).</div>
+            <div class="warning">Multiplication and division have equal priority. The same is true for addition and subtraction.</div>
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="grid2"><div class="demo-card" data-demo="bodmas1"><h3>Brackets first</h3><div class="demo-stage" id="bodmas1Stage"></div><div class="demo-controls" data-controls="bodmas1"></div></div><div class="demo-card" data-demo="bodmas2"><h3>Powers, then × and +</h3><div class="demo-stage" id="bodmas2Stage"></div><div class="demo-controls" data-controls="bodmas2"></div></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="Removing Brackets">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-concrete">🧩 Concrete → Visual → Abstract</span>
+            <h2>Removing Brackets</h2>
+            <p>The number outside the bracket multiplies every term inside it.</p>
+            <div class="note"><strong>Key rule:</strong><br><span class="eq">a(b + c) = ab + ac</span><br><span class="eq">−(b − c) = −b + c</span></div>
+            <div class="warning">A minus outside flips every sign inside: <span class="eq">−(2y − 5) = −2y + 5</span></div>
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="demo-card" data-demo="brackets"><h3>Animated expansion</h3><div class="demo-stage" id="bracketsStage"></div><div class="demo-controls" data-controls="brackets"></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="Factorization I: Common Factor">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-concrete">🧩 Concrete → Visual → Abstract</span>
+            <h2>Common Factor</h2>
+            <p>Find the largest factor shared by every term. Take it outside the bracket.</p>
+            <div class="note"><strong>Key rule:</strong><br><span class="eq">ab + ac = a(b + c)</span></div>
+            <div class="warning">Expand your answer again to check. You should get the original expression.</div>
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="demo-card" data-demo="fact1"><h3>Animated factorisation</h3><div class="demo-stage" id="fact1Stage"></div><div class="demo-controls" data-controls="fact1"></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="Factorization II: Difference of Two Squares">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-abstract">📘 Factorization II</span>
+            <h2>Difference of Two Squares</h2>
+            <p>Two square terms separated by a minus sign.</p>
+            <div class="note"><strong>Key rule:</strong><br><span class="eq">a² − b² = (a + b)(a − b)</span></div>
+            <div class="warning">A sum of two squares, such as x² + 16, cannot be factorised this way.</div>
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="demo-card" data-demo="fact2"><h3>Animated factorisation</h3><div class="demo-stage" id="fact2Stage"></div><div class="demo-controls" data-controls="fact2"></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="Factorization III: Quadratic Trinomials">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-abstract">📘 Factorization III</span>
+            <h2>Quadratic Trinomials</h2>
+            <p>For <span class="eq">x² + bx + c</span>, find two numbers that multiply to c and add to b.</p>
+            <div class="note"><strong>Key rule:</strong><br><span class="eq">x² + bx + c = (x + p)(x + q)</span> where <span class="eq">pq = c</span> and <span class="eq">p + q = b</span></div>
+            <div class="warning">For <span class="eq">ax² + bx + c</span>, multiply a × c and split the middle term.</div>
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="demo-card" data-demo="fact3"><h3>Animated factorisation</h3><div class="demo-stage" id="fact3Stage"></div><div class="demo-controls" data-controls="fact3"></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="Factorization IV: Grouping">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-concrete">🧩 Concrete → Visual → Abstract</span>
+            <h2>Factorisation by Grouping</h2>
+            <p>Use this method when there are four terms. Group them in pairs and factor each pair.</p>
+            <div class="note"><strong>Key rule:</strong><br>Both brackets must match. If they do, take the bracket out.</div>
+            
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="demo-card" data-demo="fact4"><h3>Animated factorisation</h3><div class="demo-stage" id="fact4Stage"></div><div class="demo-controls" data-controls="fact4"></div></div>
+          </div>
+        </div></div>
+      </section>
+
+      <section class="slide" data-title="Word Problems: Algebra Stories">
+        <div class="slide-shell"><div class="slide-grid">
+          <div class="pane left">
+            <span class="pane-kicker k-mixed">📝 Practice</span>
+            <h2>Word Problems</h2>
+            <p>Translate the story into an expression first, then simplify.</p>
+            <div class="note"><strong>Key rule:</strong><br>Write the expression for each part, then combine.</div>
+            
+            
+          </div>
+          <div class="pane right">
+            <span class="pane-kicker k-abstract">▶ Play/Pause</span>
+            <div class="grid2"><div class="demo-card" data-demo="word1"><h3>Sweets in boxes</h3><div class="demo-stage" id="word1Stage"></div><div class="demo-controls" data-controls="word1"></div></div><div class="demo-card" data-demo="word2"><h3>Cost of tickets</h3><div class="demo-stage" id="word2Stage"></div><div class="demo-controls" data-controls="word2"></div></div></div>
+          </div>
+        </div></div>
+      </section>
+
       <section class="slide" data-title="Abstract Practice: Type Equation Answer">
         <div class="slide-shell"><div class="slide-grid">
           <div class="pane left">
@@ -413,314 +580,6 @@
                 <button class="btn btn-ghost" id="clearAnswerBtn">Clear</button>
               </div>
               <div class="feedback" id="answerFeedback"></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="BODMAS: Order of Operations">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-concrete">🧩 Concrete</span>
-            <h2 class="step-reveal" style="--d:.1s">BODMAS</h2>
-            <p class="step-reveal" style="--d:.5s">Work out the expression in the right order, not simply from left to right.</p>
-            <div class="card white step-reveal" style="--d:1.1s"><strong>Concrete step</strong><p>Take 2 cups, then 3 groups of 4 cups. Count the groups first (3 × 4 = 12), then add the 2 cups.</p></div>
-            <div class="warning step-reveal" style="--d:1.8s">Multiply and divide have equal priority: work them left to right. Add and subtract also work left to right.</div>
-            <div class="note step-reveal" style="--d:2.5s"><strong>📢 Teacher says:</strong><br>"Jangan cari operasi paling kiri sahaja. Cari kurungan dahulu, kemudian kuasa, kemudian darab dan bahagi, akhir sekali tambah dan tolak."</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗺️ Visual → ✏️ Abstract</span>
-            <h2 class="step-reveal" style="--d:.2s">Priority Order</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><strong>B</strong> Brackets ( ) [ ]</div>
-              <div class="card step-reveal" style="--d:1.2s"><strong>O</strong> Orders: powers and roots (², √)</div>
-              <div class="card step-reveal" style="--d:1.7s"><strong>D / M</strong> Division and Multiplication (left to right)</div>
-              <div class="card step-reveal" style="--d:2.2s"><strong>A / S</strong> Addition and Subtraction (left to right)</div>
-            </div>
-            <div class="card white step-reveal" style="margin-top:12px;--d:3s"><strong>Worked examples</strong>
-              <p class="eq step-reveal" style="--d:0.6s">5 + 3 × 2 = 11</p>
-              <p class="eq step-reveal" style="--d:1.3s">(8 − 2) ÷ 3 + 4 = 6</p>
-              <p class="eq step-reveal" style="--d:2.0s">2 + 3² × 2 = 20</p>
-              <p class="eq step-reveal" style="--d:2.7s">18 ÷ 3 × 2 = 12 (not 1)</p>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Removing Brackets: Expand the Expression">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-concrete">🧩 Concrete</span>
-            <h2 class="step-reveal" style="--d:.1s">Removing Brackets</h2>
-            <p class="step-reveal" style="--d:.5s">The number outside the bracket multiplies every term inside it.</p>
-            <div class="card white step-reveal" style="--d:1.1s"><strong>Concrete step</strong><p>Three bags, each holding <span class="eq">x + 4</span>. How many x and how many 4s altogether?</p></div>
-            <div class="note step-reveal" style="--d:1.8s"><strong>Key rule:</strong><br><span class="eq">a(b + c) = ab + ac</span></div>
-            <div class="warning step-reveal" style="--d:2.5s">A minus outside flips every sign inside: <span class="eq">−(2y − 5) = −2y + 5</span></div>
-            <div class="note step-reveal" style="--d:3.2s"><strong>📢 Teacher says:</strong><br>"Tanda negatif di luar macam suis. Ia tukar semua tanda di dalam kurungan."</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-abstract">✏️ Abstract</span>
-            <h2 class="step-reveal" style="--d:.2s">Expand Step by Step</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><p class="eq step-reveal" style="--d:0.6s">3(x + 4) = 3x + 12</p></div>
-              <div class="card step-reveal" style="--d:1.3s"><p class="eq step-reveal" style="--d:1.3s">−(2y − 5) = −2y + 5</p></div>
-              <div class="card step-reveal" style="--d:1.9s"><p class="eq step-reveal" style="--d:2.0s">2(a − 3) − (a + 1) = 2a − 6 − a − 1 = a − 7</p></div>
-              <div class="card step-reveal" style="--d:2.5s"><p class="eq step-reveal" style="--d:2.7s">2[3 + 2(x − 1)] = 2[2x + 1] = 4x + 2</p><p class="tiny">Expand the inner bracket first, then the outer one.</p></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Expansion: Single Bracket">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-abstract">📘 Topic 1.2 · Expansion I</span>
-            <h2 class="step-reveal" style="--d:.1s">Expand a Single Bracket</h2>
-            <p class="step-reveal" style="--d:.5s">Multiply the term outside by every term inside the bracket.</p>
-            <div class="note step-reveal" style="--d:1s"><strong>Key rule:</strong><br><span class="eq">a(b + c) = ab + ac</span></div>
-            <div class="warning step-reveal" style="--d:1.6s">The sign matters: a negative outside flips every sign inside.</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗺️ Arrow method</span>
-            <h2 class="step-reveal" style="--d:.2s">Examples</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><p class="eq step-reveal" style="--d:0.6s">a(b + c) = ab + ac</p></div>
-              <div class="card step-reveal" style="--d:1.2s"><p class="eq step-reveal" style="--d:1.3s">3(k + 5) = 3k + 15</p></div>
-              <div class="card step-reveal" style="--d:1.7s"><p class="eq step-reveal" style="--d:2.0s">5(y − 5) = 5y − 25</p></div>
-              <div class="card step-reveal" style="--d:2.2s"><p class="eq step-reveal" style="--d:2.7s">−3(k + 5) = −3k − 15</p></div>
-              <div class="card step-reveal" style="--d:2.7s"><p class="eq step-reveal" style="--d:3.4s">−5(y − 5) = −5y + 25</p></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Expansion: Double Brackets">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-abstract">📘 Topic 1.2 · Expansion II</span>
-            <h2 class="step-reveal" style="--d:.1s">Expand Two Brackets</h2>
-            <p class="step-reveal" style="--d:.5s">Every term in the first bracket multiplies every term in the second bracket. Then simplify.</p>
-            <div class="note step-reveal" style="--d:1s"><strong>Key rule:</strong><br><span class="eq">(a + b)(c + d) = ac + ad + bc + bd</span></div>
-            <div class="warning step-reveal" style="--d:1.6s">Four products, not two. Do not stop after the first and last terms.</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗺️ Expand, then simplify</span>
-            <h2 class="step-reveal" style="--d:.2s">Examples</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><p class="eq step-reveal" style="--d:0.6s">(p + q)(p − 5) = p² − 5p + pq − 5q</p></div>
-              <div class="card step-reveal" style="--d:1.3s"><p class="eq step-reveal" style="--d:1.3s">(h − 4)(k − 2) = hk − 2h − 4k + 8</p></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Expansion: Quadratic Results">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-abstract">📘 Topic 1.2 · Expansion III</span>
-            <h2 class="step-reveal" style="--d:.1s">Combine Like Terms</h2>
-            <p class="step-reveal" style="--d:.5s">After expanding, the two middle terms are often like terms. Add them to get the final answer.</p>
-            <div class="note step-reveal" style="--d:1s"><strong>Check:</strong> the answer has one squared term, one middle term and one constant.</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗺️ Step by step</span>
-            <h2 class="step-reveal" style="--d:.2s">Worked Examples</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><p class="eq step-reveal" style="--d:0.6s">(2x + 3)(x − 4)</p><p class="eq step-reveal" style="--d:1.3s">= 2x² − 8x + 3x − 12</p><p class="eq step-reveal" style="--d:2.0s">= 2x² − 5x − 12</p></div>
-              <div class="card step-reveal" style="--d:1.5s"><p class="eq step-reveal" style="--d:2.7s">(3h − 6)(2h − 5)</p><p class="eq step-reveal" style="--d:3.4s">= 6h² − 15h − 12h + 30</p><p class="eq step-reveal" style="--d:4.1s">= 6h² − 27h + 30</p></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Factorization I: Common Factor">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-concrete">🧩 Concrete · Topic 1.2</span>
-            <h2 class="step-reveal" style="--d:.1s">Common Factor</h2>
-            <p class="step-reveal" style="--d:.5s">Find the largest factor shared by every term. Take it outside the bracket.</p>
-            <div class="note step-reveal" style="--d:1s"><strong>Key rule:</strong><br><span class="eq">ab + ac = a(b + c)</span></div>
-            <div class="card white step-reveal" style="--d:1.6s"><strong>Concrete check:</strong><p>Expand your answer again. If you get back the original expression, the factorization is correct.</p></div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗺️ Find the HCF</span>
-            <h2 class="step-reveal" style="--d:.2s">Examples</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><p class="eq step-reveal" style="--d:0.6s">2x − 8 = 2(x − 4)</p></div>
-              <div class="card step-reveal" style="--d:1.2s"><p class="eq step-reveal" style="--d:1.3s">6x² + 9x = 3x(2x + 3)</p></div>
-              <div class="card step-reveal" style="--d:1.7s"><p class="eq step-reveal" style="--d:2.0s">12xy − 8y = 4y(3x − 2)</p></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Factorization II: Difference of Two Squares">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-abstract">📘 Topic 1.2 · Factorization II</span>
-            <h2 class="step-reveal" style="--d:.1s">Difference of Two Squares</h2>
-            <p class="step-reveal" style="--d:.5s">Two square terms separated by a minus sign.</p>
-            <div class="note step-reveal" style="--d:1s"><strong>Key rule:</strong><br><span class="eq">a² − b² = (a + b)(a − b)</span></div>
-            <div class="warning step-reveal" style="--d:1.6s">A sum of two squares, such as x² + 16, cannot be factorized this way.</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗺️ Identify a and b</span>
-            <h2 class="step-reveal" style="--d:.2s">Examples</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><p class="eq step-reveal" style="--d:0.6s">x² − 16 = (x + 4)(x − 4)</p></div>
-              <div class="card step-reveal" style="--d:1.2s"><p class="eq step-reveal" style="--d:1.3s">25 − m² = (5 + m)(5 − m)</p></div>
-              <div class="card step-reveal" style="--d:1.7s"><p class="eq step-reveal" style="--d:2.0s">9x² − 16 = (3x + 4)(3x − 4)</p></div>
-              <div class="card step-reveal" style="--d:2.2s"><p class="eq step-reveal" style="--d:2.7s">25 − 81m² = (5 + 9m)(5 − 9m)</p></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Factorization III: Quadratic Trinomials">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-abstract">📘 Topic 1.2 · Factorization III</span>
-            <h2 class="step-reveal" style="--d:.1s">Quadratic Trinomials</h2>
-            <p class="step-reveal" style="--d:.5s">For <span class="eq">x² + bx + c</span>, find two numbers that multiply to <span class="eq">c</span> and add to <span class="eq">b</span>.</p>
-            <div class="note step-reveal" style="--d:1s"><strong>Key rule:</strong><br><span class="eq">x² + bx + c = (x + p)(x + q)</span> where <span class="eq">pq = c</span> and <span class="eq">p + q = b</span></div>
-            <div class="card white step-reveal" style="--d:1.6s"><strong>For ax² + bx + c</strong><p>Multiply a × c, find the pair, then split the middle term (the decomposition method).</p></div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗺️ Find the pair</span>
-            <h2 class="step-reveal" style="--d:.2s">Examples</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><p class="eq step-reveal" style="--d:0.6s">x² + 5x + 6 = (x + 2)(x + 3)</p><p class="tiny">2 × 3 = 6 and 2 + 3 = 5</p></div>
-              <div class="card step-reveal" style="--d:1.3s"><p class="eq step-reveal" style="--d:1.3s">x² + 4x − 12 = (x + 6)(x − 2)</p><p class="tiny">6 × (−2) = −12 and 6 + (−2) = 4</p></div>
-              <div class="card step-reveal" style="--d:1.9s"><p class="eq step-reveal" style="--d:2.0s">2x² + 3x − 20 = (2x − 5)(x + 4)</p><p class="tiny">Check: 2x² + 8x − 5x − 20 = 2x² + 3x − 20</p></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Factorization IV: Grouping">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-concrete">🧩 Concrete · Topic 1.2</span>
-            <h2 class="step-reveal" style="--d:.1s">Factorization by Grouping</h2>
-            <p class="step-reveal" style="--d:.5s">Use when there are four terms. Group them into pairs, then take out a common factor from each pair.</p>
-            <div class="card white step-reveal" style="--d:1.1s"><strong>Concrete step</strong><p>Split the four terms into two groups of two. Factor each group. The brackets should match.</p></div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗺️ Group → factor → match</span>
-            <h2 class="step-reveal" style="--d:.2s">Examples</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.7s"><p class="eq step-reveal" style="--d:0.6s">ax + bx + ay + by = x(a + b) + y(a + b) = (a + b)(x + y)</p></div>
-              <div class="card step-reveal" style="--d:1.4s"><p class="eq step-reveal" style="--d:1.3s">3h + hk − 6 − 2k = h(3 + k) − 2(3 + k) = (3 + k)(h − 2)</p></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Workbook Practice: Unit 3 Algebra">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-mixed">📝 Workbook · Unit 3</span>
-            <h2 class="step-reveal" style="--d:.1s">Word Problems</h2>
-            <p class="step-reveal" style="--d:.5s">Translate the situation into an algebraic expression first, then simplify.</p>
-            <div class="card white step-reveal" style="--d:1s"><strong>Q13</strong><p>There are x classes. Each class has y students. On a certain day, 13 students are absent. How many students are present?</p></div>
-            <div class="card white step-reveal" style="--d:1.6s"><strong>Q18</strong><p>Write an algebraic expression for: multiply 5 by the result of subtracting k from 8.</p></div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-mixed">✅ Answers</span>
-            <h2 class="step-reveal" style="--d:.2s">Check Your Work</h2>
-            <div class="stack">
-              <details class="card step-reveal" style="--d:.6s"><summary><strong>Q13 answer</strong></summary><p class="eq">xy − 13</p><p class="tiny">Total students = xy. Subtract the 13 absent students.</p></details>
-              <details class="card step-reveal" style="--d:1.2s"><summary><strong>Q18 answer</strong></summary><p class="eq">5(8 − k) = 40 − 5k</p></details>
-              <details class="card step-reveal" style="--d:1.8s"><summary><strong>Mastery: factorize</strong></summary><p class="eq">4ab + 16bc = 4b(a + 4c)</p></details>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Nota Guru: Parts of an Expression">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-mixed">📋 Nota Guru · Rujuk Workbook hlm. 5–8</span>
-            <h2 class="step-reveal" style="--d:.1s">Kenali Bahagian Ungkapan</h2>
-            <p class="step-reveal" style="--d:.5s">Mulakan dengan satu ayat ringkas: pelajar mesti boleh sebut sebutan, pekali, pemboleh ubah dan pemalar tanpa dibantu.</p>
-            <div class="card white step-reveal" style="--d:1.1s"><strong>Cara saya buka kelas</strong><p>Tulis <span class="eq">7x − 2</span> di papan. Tanya: "Berapa sebutan?" Biarkan mereka jawab sebelum anda tunjuk jawapan.</p></div>
-            <div class="warning step-reveal" style="--d:1.9s">Kesilapan paling kerap: dalam <span class="eq">4x − y</span>, pelajar tulis pekali bagi <span class="eq">y</span> ialah 1 dan lupa tanda negatif. Pekali sebenarnya ialah −1.</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗣️ Ayat untuk diucapkan</span>
-            <h2 class="step-reveal" style="--d:.2s">Apa Perlu Diucapkan</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.8s"><strong>1.</strong> "Potong sebelum setiap + atau −. Setiap bahagian ialah satu sebutan."</div>
-              <div class="card step-reveal" style="--d:1.4s"><strong>2.</strong> "Huruf ialah pemboleh ubah. Nombor di depan huruf ialah pekali."</div>
-              <div class="card step-reveal" style="--d:2s"><strong>3.</strong> "Nombor tanpa huruf ialah pemalar. Ia tidak berubah."</div>
-              <div class="card step-reveal" style="--d:2.6s"><strong>4.</strong> "Tanda negatif milik sebutan di belakangnya, bukan sebutan sebelumnya."</div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Nota Guru: Like Terms, Add and Subtract">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-mixed">📋 Nota Guru · Rujuk Workbook hlm. 9–12</span>
-            <h2 class="step-reveal" style="--d:.1s">Sebutan Serupa</h2>
-            <p class="step-reveal" style="--d:.5s">Sebutan serupa mempunyai huruf dan kuasa yang sama. Pekali boleh berbeza.</p>
-            <div class="note step-reveal" style="--d:1.1s"><strong>Peraturan:</strong><br><span class="eq">ax + bx = (a + b)x</span></div>
-            <div class="warning step-reveal" style="--d:1.8s">Jangan gabungkan huruf berbeza. <span class="eq">3p + 5q</span> bukan <span class="eq">8pq</span>.</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗣️ Ayat untuk diucapkan</span>
-            <h2 class="step-reveal" style="--d:.2s">Urutan Kerja</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.8s"><strong>1.</strong> Tandakan sebutan serupa dengan warna yang sama.</div>
-              <div class="card step-reveal" style="--d:1.4s"><strong>2.</strong> Susun semula supaya sebutan serupa bersebelahan.</div>
-              <div class="card step-reveal" style="--d:2s"><strong>3.</strong> Tambah atau tolak pekali sahaja. Huruf kekal.</div>
-              <div class="card step-reveal" style="--d:2.6s"><strong>Contoh guru:</strong> <span class="eq">6m − 2n + 4m + n = 10m − n</span></div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Nota Guru: Order of Operations">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-mixed">📋 Nota Guru · Rujuk Workbook hlm. 17–20</span>
-            <h2 class="step-reveal" style="--d:.1s">BODMAS dalam Kelas</h2>
-            <p class="step-reveal" style="--d:.5s">Tujuan utama: semua orang mesti dapat jawapan yang sama. Sebab itu kita bersetuju dengan satu susunan.</p>
-            <div class="card white step-reveal" style="--d:1.1s"><strong>Soalan pemanasan</strong><p><span class="eq">5 + 4 × 3</span>. Ramai pelajar jawab 27. Tanya: "Siapa yang buat darab dahulu?"</p></div>
-            <div class="warning step-reveal" style="--d:1.9s">Darab dan bahagi sama kuat. Buat dari kiri ke kanan, begitu juga tambah dan tolak.</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗣️ Ayat untuk diucapkan</span>
-            <h2 class="step-reveal" style="--d:.2s">Langkah Demi Langkah</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.8s"><strong>B</strong> Kurungan dahulu.</div>
-              <div class="card step-reveal" style="--d:1.3s"><strong>O</strong> Kuasa dan punca.</div>
-              <div class="card step-reveal" style="--d:1.8s"><strong>DM</strong> Bahagi dan darab, kiri ke kanan.</div>
-              <div class="card step-reveal" style="--d:2.3s"><strong>AS</strong> Tambah dan tolak, kiri ke kanan.</div>
-              <div class="card step-reveal" style="--d:2.9s"><strong>Semak:</strong> <span class="eq">12 − 6 ÷ 3 = 10</span>. Suruh pelajar semak dengan kalkulator.</div>
-            </div>
-          </div>
-        </div></div>
-      </section>
-
-      <section class="slide unify-size" data-title="Nota Guru: Remove Brackets">
-        <div class="slide-shell"><div class="slide-grid">
-          <div class="pane left">
-            <span class="pane-kicker k-mixed">📋 Nota Guru · Rujuk Workbook hlm. 21–24</span>
-            <h2 class="step-reveal" style="--d:.1s">Buang Kurungan</h2>
-            <p class="step-reveal" style="--d:.5s">Mulakan dengan nombor di depan kurungan. Ia darab setiap sebutan di dalam.</p>
-            <div class="card white step-reveal" style="--d:1.1s"><strong>Kumpulan kotak</strong><p>Empat kotak, setiap satu berisi <span class="eq">y + 3</span>. Berapa <span class="eq">y</span> dan berapa 3 keseluruhannya?</p></div>
-            <div class="warning step-reveal" style="--d:1.9s">Tanda negatif di depan kurungan bermakna darab dengan −1. Semua tanda di dalam bertukar.</div>
-          </div>
-          <div class="pane right">
-            <span class="pane-kicker k-visual">🗣️ Ayat untuk diucapkan</span>
-            <h2 class="step-reveal" style="--d:.2s">Tiga Langkah</h2>
-            <div class="stack">
-              <div class="card step-reveal" style="--d:.8s"><strong>1.</strong> Tulis semula dengan kurungan terbuka: <span class="eq">4(y + 3)</span></div>
-              <div class="card step-reveal" style="--d:1.4s"><strong>2.</strong> Darab setiap sebutan: <span class="eq">4y + 12</span></div>
-              <div class="card step-reveal" style="--d:2s"><strong>3.</strong> Untuk tanda negatif: <span class="eq">−(3a − 7) = −3a + 7</span></div>
-              <div class="card step-reveal" style="--d:2.6s"><strong>Peringatan:</strong> <span class="eq">2(m + 5) ≠ 2m + 5</span>. Darab semua, bukan satu sahaja.</div>
             </div>
           </div>
         </div></div>
@@ -850,6 +709,18 @@
     problems.mixed=[...problems.addsub,...problems.multiply,...problems.divide];
 
     const demoDefs={
+      expand1:{idx:0,playing:true,ms:2400,stage:'#expand1Stage',steps:[{cap:'The rule',html:'<div class="formula">a(b + c) = ab + ac</div>'},{cap:'Example: 3(k + 5)',html:'<div class="formula">3(k + 5)</div>'},{cap:'Multiply each term inside',html:'<div class="formula"><span class="term o">3k</span> <span class="term c">+ 15</span></div>'},{cap:'Final answer',html:'<div class="formula">3k + 15</div>'},{cap:'A negative outside: −3(k + 5)',html:'<div class="formula">−3k − 15</div><div class="tiny">Both terms become negative</div>'}]},
+      expand2:{idx:0,playing:true,ms:2400,stage:'#expand2Stage',steps:[{cap:'The rule: every term meets every term',html:'<div class="formula">(a + b)(c + d) = ac + ad + bc + bd</div>'},{cap:'Example: (p + q)(p − 5)',html:'<div class="formula">(p + q)(p − 5)</div>'},{cap:'Four products',html:'<div class="formula">p·p + p·(−5) + q·p + q·(−5)</div>'},{cap:'Final answer',html:'<div class="formula">p² − 5p + pq − 5q</div>'},{cap:'Another: (h − 4)(k − 2)',html:'<div class="formula">hk − 2h − 4k + 8</div><div class="tiny">Check the sign of every product</div>'}]},
+      expand3:{idx:0,playing:true,ms:2400,stage:'#expand3Stage',steps:[{cap:'Expand (2x + 3)(x − 4)',html:'<div class="formula">(2x + 3)(x − 4)</div>'},{cap:'Four products',html:'<div class="formula">2x² − 8x + 3x − 12</div>'},{cap:'Combine like terms: −8x + 3x = −5x',html:'<div class="formula">2x² − 5x − 12</div>'},{cap:'Expand (3h − 6)(2h − 5)',html:'<div class="formula">6h² − 15h − 12h + 30</div>'},{cap:'Combine: −15h − 12h = −27h',html:'<div class="formula">6h² − 27h + 30</div>'}]},
+      bodmas1:{idx:0,playing:true,ms:2400,stage:'#bodmas1Stage',steps:[{cap:'Find the first operation: brackets',html:'<div class="formula">(8 − 2) ÷ 3 + 4</div>'},{cap:'Brackets: 8 − 2 = 6',html:'<div class="formula">6 ÷ 3 + 4</div>'},{cap:'Divide next: 6 ÷ 3 = 2',html:'<div class="formula">2 + 4</div>'},{cap:'Add last',html:'<div class="formula">6</div>'}]},
+      bodmas2:{idx:0,playing:true,ms:2400,stage:'#bodmas2Stage',steps:[{cap:'Multiply before you add',html:'<div class="formula">5 + <span class="term o">4 × 3</span></div>'},{cap:'Result of 4 × 3',html:'<div class="formula">5 + 12</div>'},{cap:'Add last',html:'<div class="formula">17</div>'},{cap:'Powers come before × and ÷',html:'<div class="formula">2 + <span class="term o">3²</span> × 2</div><div class="tiny">3² = 9, not 6</div>'},{cap:'Then × and +',html:'<div class="formula">2 + 9 × 2 = 2 + 18 = 20</div>'}]},
+      brackets:{idx:0,playing:true,ms:2400,stage:'#bracketsStage',steps:[{cap:'Multiply every term: 3(x + 4)',html:'<div class="formula">3x + 12</div>'},{cap:'Minus outside: −(2y − 5)',html:'<div class="formula">−2y + 5</div><div class="tiny">Every sign inside flips</div>'},{cap:'Two groups: 2(a − 3) − (a + 1)',html:'<div class="formula">2a − 6 − a − 1</div>'},{cap:'Collect like terms',html:'<div class="formula">a − 7</div>'},{cap:'Nested: 2[3 + 2(x − 1)]',html:'<div class="formula">2[3 + 2x − 2] = 2[2x + 1] = 4x + 2</div><div class="tiny">Inside bracket first</div>'}]},
+      fact1:{idx:0,playing:true,ms:2400,stage:'#fact1Stage',steps:[{cap:'Find the common factor of 2x and 8',html:'<div class="formula">2x − 8</div>'},{cap:'Take out 2',html:'<div class="formula">2(x − 4)</div>'},{cap:'Common factor 3x',html:'<div class="formula">6x² + 9x = 3x(2x + 3)</div>'},{cap:'Common factor 4y',html:'<div class="formula">12xy − 8y = 4y(3x − 2)</div>'},{cap:'Check by expanding',html:'<div class="formula">4y(3x − 2) = 12xy − 8y ✅</div>'}]},
+      fact2:{idx:0,playing:true,ms:2400,stage:'#fact2Stage',steps:[{cap:'x² − 16: write as a² − b²',html:'<div class="formula">x² − 4²</div>'},{cap:'Use a² − b² = (a + b)(a − b)',html:'<div class="formula">(x + 4)(x − 4)</div>'},{cap:'25 − m²',html:'<div class="formula">(5 + m)(5 − m)</div>'},{cap:'9x² − 16 = (3x)² − 4²',html:'<div class="formula">(3x + 4)(3x − 4)</div>'},{cap:'Caution: x² + 16 does not factorise this way',html:'<div class="danger"><span class="formula">x² + 16 ❌</span></div>'}]},
+      fact3:{idx:0,playing:true,ms:2400,stage:'#fact3Stage',steps:[{cap:'x² + 5x + 6: find two numbers',html:'<div class="formula">product 6, sum 5</div>'},{cap:'2 and 3: 2 × 3 = 6, 2 + 3 = 5',html:'<div class="formula">(x + 2)(x + 3)</div>'},{cap:'x² + 4x − 12: 6 × (−2) = −12, 6 − 2 = 4',html:'<div class="formula">(x + 6)(x − 2)</div>'},{cap:'2x² + 3x − 20: 2 × (−20) = −40',html:'<div class="formula">2x² + 8x − 5x − 20</div>'},{cap:'Group and factor',html:'<div class="formula">2x(x + 4) − 5(x + 4) = (2x − 5)(x + 4)</div>'}]},
+      fact4:{idx:0,playing:true,ms:2400,stage:'#fact4Stage',steps:[{cap:'ax + bx + ay + by: group the pairs',html:'<div class="formula">(ax + bx) + (ay + by)</div>'},{cap:'Factor each group',html:'<div class="formula">x(a + b) + y(a + b)</div>'},{cap:'Common bracket (a + b) comes out',html:'<div class="formula">(a + b)(x + y)</div>'},{cap:'3h + hk − 6 − 2k: group',html:'<div class="formula">h(3 + k) − 2(3 + k)</div>'},{cap:'Final answer',html:'<div class="formula">(3 + k)(h − 2)</div>'}]},
+      word1:{idx:0,playing:true,ms:2400,stage:'#word1Stage',steps:[{cap:'A box has y sweets. Mei has 4 boxes.',html:'<div class="formula">4 boxes × y = 4y</div>'},{cap:'She eats 7 sweets.',html:'<div class="formula">4y − 7</div>'},{cap:'Check: if y = 5, she has 20 − 7 = 13 sweets left',html:'<div class="success"><span class="formula">4y − 7 ✅</span></div>'}]},
+      word2:{idx:0,playing:true,ms:2400,stage:'#word2Stage',steps:[{cap:'One ticket costs RM (x + 3).',html:'<div class="formula">Ali buys 4 tickets</div>'},{cap:'Total cost = 4 × (x + 3)',html:'<div class="formula">4(x + 3)</div>'},{cap:'Expand the bracket',html:'<div class="formula">4x + 12</div>'}]},
       parts:{idx:0,playing:true,ms:2300,stage:'#partsStage',steps:[
         {cap:'Start with one expression',html:'<div class="formula">7x + 3y - 9</div>'},
         {cap:'Terms are separated by + or −',html:'<span class="term x">7x</span><span class="term y">+3y</span><span class="term c">-9</span>'},
